@@ -1,0 +1,1246 @@
+Unity Editor version:    6000.6.5f1 (3ff58d469c8a)
+Branch:                  6000.6/staging
+Build type:              Release
+Batch mode:              NO
+macOS version:           Version 27.0.1 (Build 26A434)
+Darwin version:          27.0.0
+Architecture:            arm64
+Running under Rosetta:   NO
+Available memory:        16384 MB
+Date:                    2026-11-06T16:08:32Z
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 6016)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 6018)
+VBCSCompiler prewarm took 22.22 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kulikovsemyon" at "2026-11-06T16:08:32.422931Z"
+
+COMMAND LINE ARGUMENTS:
+/Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/MacOS/Unity
+-projectpath
+/Users/kulikovsemyon/Documents/GitHub/Kapibara
+-acceptSoftwareTermsForThisRunOnly
+-useHub
+-hubIPC
+-cloudEnvironment
+production
+-licensingIpc
+LicenseClient-kulikovsemyon
+-hubSessionId
+6e88efcb-efdb-42e0-8f32-5db171d048f3
+-accessToken
+7dEPSj4S5HT0d0yn8stdPbgCrKkbpF5Kc6fVnnM_RcI009f
+Successfully changed project path to: /Users/kulikovsemyon/Documents/GitHub/Kapibara
+/Users/kulikovsemyon/Documents/GitHub/Kapibara
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [8258273152]  Target information:
+
+Player connection [8258273152]  * "[IP] 172.20.10.7 [Port] 55504 [Flags] 2 [Guid] 3568195229 [EditorId] 3568195229 [Version] 1048832 [Id] OSXEditor(0,MacBook-Pro-Semen.local) [Debug] 1 [PackageName] OSXEditor [ProjectName] Editor" 
+
+Player connection [8258273152]  * "[IP] 198.18.0.1 [Port] 55504 [Flags] 2 [Guid] 3568195229 [EditorId] 3568195229 [Version] 1048832 [Id] OSXEditor(0,MacBook-Pro-Semen.local) [Debug] 1 [PackageName] OSXEditor [ProjectName] Editor" 
+
+Player connection [8258273152] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [8258273152] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              8ef6a33deec74456a310cf00ac906dc0
+  Correlation Id:          91de7d267c0c82a78c2d14878b53b7db
+  External correlation Id: 2901132660517351358
+  Machine Id:              Ajii9BkQAxjTMfWNtfF0ygpnf44=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-kulikovsemyon" (connect: 0.00s, validation: 0.00s, handshake: 0.64s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kulikovsemyon-notifications" at "2026-11-06T16:08:33.06593Z"
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated the access token 7dEPSj4S5H...
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-TZCS-E2AQ-3256-48K7-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 10170827008732-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-TZCS-E2AQ-3256-48K7-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 10170827008732-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Module] Licensing Background thread has ended after 0.65s
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 369379f77002edffdca548c89c648eb5
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052672
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+[Package Manager] Connected to IPC stream "Upm-6015" after 0.3 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-TZCS-E2AQ-3256-48K7-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 10170827008732-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Library Redirect Path: Library/
+Launching Unity Data Store - /Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/Helpers/Unity.DataStore 
+Unity Data Store artifact dir = Library/DataStore, working dir = /Users/kulikovsemyon/Documents/GitHub/KapibaraUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.5f1 (3ff58d469c8a)
+[EntityIdStore] init: VM path (explicit commit), pageSize=16384, blockCount=262144, entitiesPerBlock=1024, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path /Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path /Users/kulikovsemyon/Documents/GitHub/Kapibara/Assets
+GfxDevice: creating device client; kGfxThreadingModeThreaded
+ preferred device: Apple M1 Pro (high power)
+Metal devices available: 1
+0: Apple M1 Pro (high power)
+Using device Apple M1 Pro (high power)
+Initializing Metal device caps: Apple M1 Pro
+Mac GPU Family: 2
+Apple GPU Family: 7
+MSL Version: 3.0
+Has Float MSAA: 1
+Has Float Filtering: 1
+ReadWrite Texture Tier: 2
+Initialize mono
+Mono path[0] = '/Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/Resources/Scripting/Managed'
+Mono path[1] = '/Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/Resources/Scripting/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = '/Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/Resources/Scripting/MonoBleedingEdge/lib/mono/unityjit-macos'
+Mono config path = '/Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/Resources/Scripting/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56015
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: /Applications/Unity/Hub/Editor/6000.6.5f1/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: /Applications/Unity/Hub/Editor/6000.6.5f1/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll
+Register platform support module: /Applications/Unity/Hub/Editor/6000.6.5f1/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.002147 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.070 seconds
+Domain Reload Profiling: 1582ms
+	BeginReloadAssembly (120ms)
+		CreateAndSetChildDomain (4ms)
+	RebuildCommonClasses (4ms)
+	RebuildNativeTypeToScriptingClass (21ms)
+	initialDomainReloadingComplete (54ms)
+	LoadAllAssembliesAndSetupDomain (312ms)
+		LoadAssemblies (118ms)
+		TypeCache.Refresh (221ms)
+			TypeCache.ScanAssembly (204ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (1071ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (86ms)
+			ProcessInitializeOnLoadAttributes (85ms)
+			ProcessInitializeOnLoadMethodAttributes (703ms)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-TZCS-E2AQ-3256-48K7-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 10170827008732-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 71 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.2d.animation@16.0.1 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.2d.animation@899988b542b9)
+    com.unity.2d.aseprite@6.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.2d.aseprite@ab909e3e9b5f)
+    com.unity.2d.psdimporter@15.0.1 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.2d.psdimporter@e02a9153d8d9)
+    com.unity.2d.spriteshape@16.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3)
+    com.unity.2d.tilemap.extras@9.0.1 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.2d.tilemap.extras@9446f3c60919)
+    com.unity.2d.tooling@4.0.1 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.2d.tooling@4e93af4036ee)
+    com.unity.collab-proxy@2.13.6 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4)
+    com.unity.ide.rider@3.0.38 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.ide.rider@1f60b3138684)
+    com.unity.ide.visualstudio@2.0.26 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.inputsystem@1.20.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194)
+    com.unity.learn.iet-framework@6.0.7 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.learn.iet-framework@96330db47073)
+    com.unity.visualscripting@1.9.12 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.visualscripting@4edfcc09512f)
+    com.unity.settings-manager@2.1.1 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.settings-manager@0b8638c5ce86)
+    com.unity.2d.common@15.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.2d.common@b779c433ed47)
+    com.unity.searcher@4.9.5 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.profiling.core@8a49f7027d06)
+    com.unity.nuget.mono-cecil@1.11.6 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.2d.sprite@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.2d.sprite@752945c75a6f)
+    com.unity.2d.tilemap@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.2d.tilemap@f4c7bd71ac8a)
+    com.unity.render-pipelines.universal@17.6.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.render-pipelines.universal@2309ae255609)
+    com.unity.test-framework@1.8.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.test-framework@80f691d4262b)
+    com.unity.timeline@6.6.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.timeline@4891807c6bd8)
+    com.unity.ugui@2.6.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.ugui@42f0bd825000)
+    com.unity.modules.accessibility@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.1.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.ext.nunit@0198eae3b53e)
+    com.unity.render-pipelines.core@17.6.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.render-pipelines.core@285af6b8c83f)
+    com.unity.shadergraph@17.6.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.shadergraph@58bcb150677d)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.editorcoroutines@6.6.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.editorcoroutines@8cd72baa102a)
+    com.unity.mathematics@1.4.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.mathematics@8306a64d0cd6)
+    com.unity.collections@6.6.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.collections@10fff0607388)
+    com.unity.graph-authoring@1.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.graph-authoring@cfd2588851ee)
+    com.unity.burst@2.0.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.burst@626e66ab421b)
+    com.unity.test-framework.performance@6.6.0 (location: /Users/kulikovsemyon/Documents/GitHub/Kapibara/Library/PackageCache/com.unity.test-framework.performance@54c5bd86aedb)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.01 seconds
+Starting: /Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/Resources/BuildPipeline/bee_backend --ipc --defer-dag-verification --dagfile="Library/Bee/2000b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: /Users/kulikovsemyon/Documents/GitHub/Kapibara
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "/Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/Resources/Scripting/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "/Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/Resources/Scripting/NetStandard/Extensions/2.0.0/System.Runtime.InteropServices.WindowsRuntime.dll"
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.componentmodel.composition has duplicate hint path. Ignoring "/Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/Resources/Scripting/UnityReferenceAssemblies/unity-4.8-api/System.ComponentModel.Composition.dll" in favor of "/Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/Resources/Scripting/NetStandard/compat/2.1.0/shims/netfx/System.ComponentModel.Composition.dll"
+ExitCode: 0 Duration: 0s523ms
+[ 887/1188  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.49 seconds), 1 items updated, 1188 evaluated
+AssetDatabase: script compilation time: 1.215440s
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 4.15 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 2.21 ms, found 3 plugins.
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.856 seconds
+Domain Reload Profiling: 1809ms
+	BeginReloadAssembly (273ms)
+		DisableScriptedObjects (16ms)
+		CreateAndSetChildDomain (144ms)
+	RebuildCommonClasses (7ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (41ms)
+	LoadAllAssembliesAndSetupDomain (617ms)
+		LoadAssemblies (304ms)
+		TypeCache.Refresh (173ms)
+			TypeCache.ScanAssembly (155ms)
+		AnalyzeDomain (68ms)
+			BuildScriptInfoCaches (60ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (856ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (87ms)
+			ProcessInitializeOnLoadAttributes (340ms)
+			ProcessInitializeOnLoadMethodAttributes (164ms)
+		AwakeInstancesAfterBackupRestoration (17ms)
+Starting new worker id: 0 with log in /Users/kulikovsemyon/Documents/GitHub/Kapibara/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=54b89b4c8a56f42a0b769f5fbd536369): Total: 4.304 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1987 ms
+		Asset DB Callback time: managed=32 ms, native=9 ms
+		Scripting: domain reloads=1, domain reload time=993 ms, compile time=1217 ms, other=64 ms
+		Project Asset Count: scripts=1761, non-scripts=3487
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 1
+	InvokeCustomDependenciesCallbacks: 0.257ms
+	InvokePackagesCallback: 10.304ms
+	ApplyChangesToAssetFolders: 0.338ms
+	Scan: 682.458ms
+	Collect global state as custom dependencies: 14.098ms
+	CategorizeScriptCompilationAssets: 60.939ms
+	ProcessAssetsWithTransientArtifactChanges: 70.178ms
+	CategorizeAssets: 94.153ms
+	CompileScripts: 1217.020ms
+	ImportOutOfDateAssets: 872.522ms (865.116ms without children)
+		ReloadNativeAssets: 1.024ms
+		UnloadImportedAssets: 2.861ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.961ms
+		ImportSchedulerStart: 2.557ms
+	PostProcessAllAssets: 32.060ms
+		MonoPostProcessAllAssets: 32.019ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 11.545ms
+			SyncVS.PostprocessSyncProject 8.255ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.247ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.212ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.607ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.498ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.357ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.193ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.181ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.140ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.127ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.096ms
+	UnloadStreamsBegin: 2.995ms
+	PersistCurrentRevisions: 0.157ms
+	GenerateScriptTypeHashes: 2.140ms
+	GenerateScriptTypeSerializationHashes: 3.539ms
+	Untracked: 1244.248ms
+
+Application.AssetDatabase Initial Refresh End
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Launching external process: /Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/Helpers/UnityShaderCompiler
+Launched and connected shader compiler UnityShaderCompiler after 0.04 seconds
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Scanning for USB devices : 0.024ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Second Project
+2026-11-06 20:08:41.513 Unity[6015:251480] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7b021da760 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+Unloading 28 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Capybara67/Scenes/Capybara67_Idle.unity'
+	Deserialize:            6.876 ms
+	Integration:            13.099 ms
+	Integration of assets:  0.005 ms
+	Thread Wait Time:       0.010 ms
+	Total Operation Time:   19.989 ms
+Unloading 7702 unused Assets / (9.5 MB). Loaded Objects now: 8730.
+Memory consumption went from 266.5 MB to 257.0 MB.
+Total: 10.991167 ms (FindLiveObjects: 0.795167 ms CreateObjectMapping: 0.311458 ms MarkObjects: 6.996958 ms  DeleteObjects: 2.717917 ms)
+
+[LAYOUT] About to load UserSettings/Layouts/default-6000.dwlt, keepMainWindow=False
+Worker ready: AssetImportWorkerHW0 0
+Curl error 35: Cert verify failed. Certificate could not be verified (either omitted or unsupported). UnityTls error code: 7
+[LAYOUT] About to save layout /Users/kulikovsemyon/Documents/GitHub/Kapibara/UserSettings/Layouts/default-6000.dwlt
+[LAYOUT] About to save layout /Users/kulikovsemyon/Library/Preferences/Unity/Editor-5.x/Layouts/current/default-6000.dwlt
+[MODES] ModeService[default].InitializeCurrentMode
+[MODES] ModeService[default].RaiseModeChanged(default, default)
+[Project] Loading completed in 10.310 seconds
+	Project init time: 				8.198 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.270 seconds
+		Asset Database init time: 		0.430 seconds
+		Global illumination init time: 	0.003 seconds
+		Assemblies load time: 			1.621 seconds
+		Unity extensions init time: 	0.042 seconds
+		Asset Database refresh time: 	4.306 seconds
+	Scene opening time: 			1.710 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1793981322685,"processId":6015,"projectLoad":10.310044375,"projectInit":8.197837209,"templateInit":0.0,"packageManagerInit":0.269538833,"assetDatabaseInit":0.430076583,"globalIlluminationInit":0.00305625,"assembliesLoad":1.621405542,"unityExtensionsInit":0.04193425,"assetDatabaseRefresh":4.306381208,"sceneOpening":1.709842542}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1793981322686,"processId":6015,"editorVersion":"6000.6.5f1 (3ff58d469c8a)","branch":"6000.6/staging","buildType":"Release","platform":"OSX"}
+Subscribe to USB device events
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+2026-11-06 20:08:43.087 Unity[6015:251480] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7b021d9720 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+Curl error 35: Cert verify failed. Certificate could not be verified (either omitted or unsupported). UnityTls error code: 7
+Reloading assemblies due to reload request.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Thread 0x71257f3000 may have been prematurely finalized
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+2026-11-06 20:08:46.783 Unity[6015:251480] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7b021db340 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.513 seconds
+Domain Reload Profiling: 3789ms
+	BeginReloadAssembly (2031ms)
+		DisableScriptedObjects (79ms)
+		CreateAndSetChildDomain (195ms)
+	RebuildCommonClasses (7ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (38ms)
+	LoadAllAssembliesAndSetupDomain (185ms)
+		LoadAssemblies (84ms)
+		TypeCache.Refresh (11ms)
+		AnalyzeDomain (21ms)
+			ResolveRequiredComponents (17ms)
+	FinalizeReload (1514ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (213ms)
+			ProcessInitializeOnLoadAttributes (285ms)
+			ProcessInitializeOnLoadMethodAttributes (49ms)
+		AwakeInstancesAfterBackupRestoration (511ms)
+No restricted APIs configured; Validation skipped.
+Checking 20 assemblies for restricted APIs found 0 usage(s) in 3 ms
+
+Asset Pipeline Refresh (id=2f82d9ecc722a4244a34896f9daa0149): Total: 5.459 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1831 ms
+		Asset DB Callback time: managed=1149 ms, native=173 ms
+		Scripting: domain reloads=1, domain reload time=2302 ms, compile time=1 ms, other=0 ms
+		Project Asset Count: scripts=1761, non-scripts=3487
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 1.262ms
+	ApplyChangesToAssetFolders: 0.240ms
+	Collect global state as custom dependencies: 2.738ms
+	ProcessAssetsWithTransientArtifactChanges: 166.453ms
+	CategorizeAssets: 72.667ms
+	CompileScripts: 1.458ms
+	ImportOutOfDateAssets: 1522.437ms (1519.599ms without children)
+		CollectScriptTypesHashes: 1.507ms
+		ReloadNativeAssets: 0.867ms
+		UnloadImportedAssets: 0.935ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.735ms
+		ImportSchedulerStart: 0.285ms
+	PostProcessAllAssets: 1315.393ms
+		AssemblyValidation.PostprocessAllAssets 22.713ms
+		SpriteAtlasDatabase.OnAssetPostprocessCallback 18.768ms
+		PostProcessCallbackCreateDeferredMaterials 17.111ms
+		ShaderAssetModifiedCallback 10.708ms
+		ComputeShaderImportPostprocess 9.657ms
+		RaytracingShaderImportPostprocess 9.614ms
+		SpeedTreeImporter.PostprocessAllAssets 8.094ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 4.204ms
+		BlockShaderImporter.PostprocessAllAssets 3.937ms
+		XRBuildSystem.XRAssetImported 0.157ms
+		MonoPostProcessAllAssets: 1147.390ms
+			SyncVS.PostprocessSyncProject 497.554ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 204.813ms
+			AssetPostprocessor.OnPostprocessAllAssets 88.199ms
+			PostProcessor.OnPostprocessAllAssets 55.230ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 38.303ms
+			MaterialPostprocessor.OnPostprocessAllAssets 38.140ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 37.990ms
+			AssetChangedListener.OnPostprocessAllAssets 33.120ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 24.403ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 22.365ms
+			UtilityWindowPostProcessor.OnPostprocessAllAssets 12.667ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 9.283ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 8.611ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 4.679ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 3.034ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.796ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 1.189ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.172ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.841ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.571ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.476ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.456ms
+			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.453ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.404ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.377ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.372ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.333ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.275ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.249ms
+			AssetProcessor.OnPostprocessAllAssets 0.201ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.182ms
+			SpriteLibraryAssetPostprocessor.OnPostprocessAllAssets 0.147ms
+			AssetEvents.OnPostprocessAllAssets 0.143ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.107ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.102ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.102ms
+			PSDImportPostProcessor.OnPostprocessAllAssets 0.096ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.087ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.069ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.067ms
+			PSDImporterAssetPostProcessor.OnPostprocessAllAssets 0.058ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.056ms
+	PostAssetChangesProfiler: 8.069ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.300ms
+	UnloadStreamsBegin: 1.138ms
+	PersistCurrentRevisions: 0.157ms
+	GenerateScriptTypeHashes: 3.277ms
+	GenerateScriptTypeSerializationHashes: 6.027ms
+	Untracked: 2362.698ms
+
+Created GICache directory at /Users/kulikovsemyon/Library/Caches/com.unity3d.UnityEditor/GiCache. Took: 0.005s, timestamps: [10.327 - 10.332]
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=f5ba65b37783f40af808e449aa5f647e): Total: 0.001 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "7dEPSj4S"... (expires: 2026-11-06T18:01:23Z)
+Curl error 35: Cert verify failed. Certificate could not be verified (either omitted or unsupported). UnityTls error code: 7
+[Licensing::Client] Successfully resolved entitlement details
+SpriteAtlasPacking completed in 0.006020 sec
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.665 ms
+	Integration:            356.548 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.007 ms
+	Total Operation Time:   357.221 ms
+<color=#ffffff>Gameplay Start</color>
+<color=#6b6b6b>Assets/Users/kulikovsemyon/Documents/GitHub/Kapibara/Assets/PluginYourGames/Scripts/Basic/GameplayAPI.cs: 23</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+YG.YG2:Message (string) (at Assets/PluginYourGames/Scripts/Basic/YG2.cs:181)
+YG.YG2:GameplayStart (bool) (at Assets/PluginYourGames/Scripts/Basic/GameplayAPI.cs:23)
+Capybara67.Idle.CapyIdleGame:PlatformPlaying (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:158)
+Capybara67.Idle.CapyIdleGame:PlatformReady () (at Assets/Capybara67/Idle/CapyIdleGame.cs:153)
+Capybara67.Idle.CapyIdleGame:BindPlatform () (at Assets/Capybara67/Idle/CapyIdleGame.cs:148)
+Capybara67.Idle.CapyIdleGame:Start () (at Assets/Capybara67/Idle/CapyIdleGame.cs:73)
+
+(Filename: Assets/PluginYourGames/Scripts/Basic/YG2.cs Line: 181)
+
+Project ID request failed, Reason: The requested URL returned error: 403 (403).
+Unknown Unity Connect error (400). Please contact support at support@unity.com while processing request "https://services.unity.com/api/unity/legacy/v1/projects/94d5a002-5d39-46b7-b449-b82448588da8", HTTP error code 403
+.Curl error 35: Cert verify failed. Certificate could not be verified (either omitted or unsupported). UnityTls error code: 7
+<color=#ffffff>Gameplay Stop</color>
+<color=#6b6b6b>Assets/Users/kulikovsemyon/Documents/GitHub/Kapibara/Assets/PluginYourGames/Scripts/Basic/GameplayAPI.cs: 36</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+YG.YG2:Message (string) (at Assets/PluginYourGames/Scripts/Basic/YG2.cs:181)
+YG.YG2:GameplayStop (bool) (at Assets/PluginYourGames/Scripts/Basic/GameplayAPI.cs:36)
+Capybara67.Idle.CapyIdleGame:PlatformPlaying (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:158)
+Capybara67.Idle.CapyIdleGame:Suspend (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:137)
+Capybara67.Idle.CapyIdleGame:OnApplicationFocus (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:135)
+UnityEditor.PlayModeView:SetFocus (bool) (at /Users/bokken/build/output/unity/unity/Editor/Mono/PlayModeView/PlayModeView.cs:510)
+UnityEditor.GameView:OnLostFocus () (at /Users/bokken/build/output/unity/unity/Editor/Mono/GameView/GameView.cs:424)
+UnityEditor.HostView:OnLostFocus () (at /Users/bokken/build/output/unity/unity/Editor/Mono/HostView.cs:351)
+UnityEditor.GUIView:Focus ()
+UnityEditor.EditorWindow:Focus () (at /Users/bokken/build/output/unity/unity/Editor/Mono/EditorWindow.cs:534)
+UnityEditor.EditorWindow:ShowAsDropDown (UnityEngine.Rect,UnityEngine.Vector2,UnityEditor.PopupLocation[],UnityEditor.ShowMode,bool) (at /Users/bokken/build/output/unity/unity/Editor/Mono/EditorWindow.cs:696)
+UnityEditor.PopupWindow:Init (UnityEngine.Rect,UnityEditor.PopupWindowContent,UnityEditor.PopupLocation[],UnityEditor.ShowMode,bool) (at /Users/bokken/build/output/unity/unity/Editor/Mono/GUI/PopupWindow.cs:108)
+UnityEditor.PopupWindow:Show (UnityEngine.Rect,UnityEditor.PopupWindowContent,UnityEditor.PopupLocation[],UnityEditor.ShowMode) (at /Users/bokken/build/output/unity/unity/Editor/Mono/GUI/PopupWindow.cs:76)
+UnityEditor.PopupWindow:Show (UnityEngine.Rect,UnityEditor.PopupWindowContent,UnityEditor.PopupLocation[]) (at /Users/bokken/build/output/unity/unity/Editor/Mono/GUI/PopupWindow.cs:56)
+UnityEditor.PopupWindow:Show (UnityEngine.Rect,UnityEditor.PopupWindowContent) (at /Users/bokken/build/output/unity/unity/Editor/Mono/GUI/PopupWindow.cs:51)
+UnityEditor.EditorGUI:GameViewSizePopup (UnityEngine.Rect,UnityEditor.GameViewSizeGroupType,int,UnityEditor.IGameViewSizeMenuUser,UnityEngine.GUIStyle) (at /Users/bokken/build/output/unity/unity/Editor/Mono/GUI/InternalEditorGUI.cs:280)
+UnityEditor.EditorGUILayout:GameViewSizePopup (UnityEditor.GameViewSizeGroupType,int,UnityEditor.IGameViewSizeMenuUser,UnityEngine.GUIStyle,UnityEngine.GUILayoutOption[]) (at /Users/bokken/build/output/unity/unity/Editor/Mono/GUI/InternalEditorGUILayout.cs:21)
+UnityEditor.GameView:DoToolbarGUI () (at /Users/bokken/build/output/unity/unity/Editor/Mono/GameView/GameView.cs:624)
+UnityEditor.GameView:OnGUI () (at /Users/bokken/build/output/unity/unity/Editor/Mono/GameView/GameView.cs:973)
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect) (at /Users/bokken/build/output/unity/unity/Editor/Mono/HostView.cs:522)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect) (at /Users/bokken/build/output/unity/unity/Editor/Mono/GUI/DockArea.cs:421)
+UnityEditor.DockArea:OldOnGUI () (at /Users/bokken/build/output/unity/unity/Editor/Mono/GUI/DockArea.cs:412)
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/IMGUIContainer.cs:387)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/IMGUIContainer.cs:716)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,System.Action,bool) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/IMGUIContainer.cs:685)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,bool) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/IMGUIContainer.cs:678)
+UnityEngine.UIElements.IMGUIContainer:SendEventToIMGUIRaw (UnityEngine.UIElements.EventBase,bool,bool) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/IMGUIContainer.cs:634)
+UnityEngine.UIElements.IMGUIContainer:SendEventToIMGUI (UnityEngine.UIElements.EventBase,bool,bool) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/IMGUIContainer.cs:623)
+UnityEngine.UIElements.IMGUIContainer:HandleEventBubbleUp (UnityEngine.UIElements.EventBase) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/IMGUIContainer.cs:780)
+UnityEngine.UIElements.EventDispatchUtilities:HandleEventAcrossPropagationPathWithCompatibilityEvent (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.UIElements.VisualElement,bool) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:325)
+UnityEngine.UIElements.EventDispatchUtilities:DispatchToElementUnderPointerOrPanelRoot (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,int,UnityEngine.Vector2) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:532)
+UnityEngine.UIElements.EventDispatchUtilities:DispatchToCapturingElementOrElementUnderPointer (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,int,UnityEngine.Vector2) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:569)
+UnityEngine.UIElements.PointerDownEvent:Dispatch (UnityEngine.UIElements.BaseVisualElementPanel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/PointerEvents.cs:1440)
+UnityEngine.UIElements.EventDispatcher:ProcessEvent (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:420)
+UnityEngine.UIElements.EventDispatcher:Dispatch (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.UIElements.DispatchMode) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:216)
+UnityEngine.UIElements.BaseVisualElementPanel:SendEvent (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.DispatchMode) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Panel.cs:788)
+UnityEditor.UIElements.EditorEventDispatchUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.Event) (at /Users/bokken/build/output/unity/unity/Modules/UIElementsEditor/EditorEventDispatchUtility.cs:89)
+UnityEditor.UIElements.DefaultWindowBackend:ProcessEvent (UnityEngine.Event) (at /Users/bokken/build/output/unity/unity/Modules/UIElementsEditor/WindowBackends/DefaultWindowBackend.cs:114)
+UnityEditor.GUIView:ProcessEvent (UnityEngine.EntityId,intptr,bool&) (at /Users/bokken/build/output/unity/unity/Editor/Mono/GUIView.cs:70)
+
+(Filename: Assets/PluginYourGames/Scripts/Basic/YG2.cs Line: 181)
+
+[Licensing::Client] Successfully resolved entitlement details
+Curl error 35: Cert verify failed. Certificate could not be verified (either omitted or unsupported). UnityTls error code: 7
+<color=#ffffff>Gameplay Start</color>
+<color=#6b6b6b>Assets/Users/kulikovsemyon/Documents/GitHub/Kapibara/Assets/PluginYourGames/Scripts/Basic/GameplayAPI.cs: 23</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+YG.YG2:Message (string) (at Assets/PluginYourGames/Scripts/Basic/YG2.cs:181)
+YG.YG2:GameplayStart (bool) (at Assets/PluginYourGames/Scripts/Basic/GameplayAPI.cs:23)
+Capybara67.Idle.CapyIdleGame:PlatformPlaying (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:158)
+Capybara67.Idle.CapyIdleGame:Suspend (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:141)
+Capybara67.Idle.CapyIdleGame:OnApplicationFocus (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:135)
+UnityEditor.PlayModeView:SetFocus (bool) (at /Users/bokken/build/output/unity/unity/Editor/Mono/PlayModeView/PlayModeView.cs:514)
+UnityEditor.GameView:OnFocus () (at /Users/bokken/build/output/unity/unity/Editor/Mono/GameView/GameView.cs:410)
+UnityEditor.HostView:OnFocus () (at /Users/bokken/build/output/unity/unity/Editor/Mono/HostView.cs:326)
+UnityEditor.ContainerWindow:Internal_Destroy ()
+UnityEditor.ContainerWindow:OnDestroy () (at /Users/bokken/build/output/unity/unity/Editor/Mono/ContainerWindow.cs:81)
+UnityEngine.Object:DestroyImmediate (UnityEngine.Object,bool)
+UnityEditor.ContainerWindow:Close () (at /Users/bokken/build/output/unity/unity/Editor/Mono/ContainerWindow.cs:439)
+UnityEditor.ContainerWindow:RequestCloseSentByNativeCode () (at /Users/bokken/build/output/unity/unity/Editor/Mono/ContainerWindow.cs:447)
+
+(Filename: Assets/PluginYourGames/Scripts/Basic/YG2.cs Line: 181)
+
+TrimDiskCacheJob: Current cache size 8mb
+<color=#ffffff>Gameplay Stop</color>
+<color=#6b6b6b>Assets/Users/kulikovsemyon/Documents/GitHub/Kapibara/Assets/PluginYourGames/Scripts/Basic/GameplayAPI.cs: 36</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+YG.YG2:Message (string) (at Assets/PluginYourGames/Scripts/Basic/YG2.cs:181)
+YG.YG2:GameplayStop (bool) (at Assets/PluginYourGames/Scripts/Basic/GameplayAPI.cs:36)
+Capybara67.Idle.CapyIdleGame:PlatformPlaying (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:158)
+Capybara67.Idle.CapyIdleGame:Suspend (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:137)
+Capybara67.Idle.CapyIdleGame:OnApplicationFocus (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:135)
+UnityEditor.PlayModeView:SetFocus (bool) (at /Users/bokken/build/output/unity/unity/Editor/Mono/PlayModeView/PlayModeView.cs:510)
+UnityEditor.GameView:OnLostFocus () (at /Users/bokken/build/output/unity/unity/Editor/Mono/GameView/GameView.cs:424)
+UnityEditor.HostView:OnLostFocus () (at /Users/bokken/build/output/unity/unity/Editor/Mono/HostView.cs:351)
+UnityEditor.HostView:DeregisterSelectedPane (bool,bool,bool) (at /Users/bokken/build/output/unity/unity/Editor/Mono/HostView.cs:666)
+UnityEditor.HostView:SetActualViewInternal (UnityEditor.EditorWindow,bool) (at /Users/bokken/build/output/unity/unity/Editor/Mono/HostView.cs:123)
+UnityEditor.DockArea:SetSelectedPrivate (int,bool) (at /Users/bokken/build/output/unity/unity/Editor/Mono/GUI/DockArea.cs:118)
+UnityEditor.DockArea:set_selected (int) (at /Users/bokken/build/output/unity/unity/Editor/Mono/GUI/DockArea.cs:109)
+UnityEditor.DockArea:DragTab (UnityEngine.Rect,single,UnityEngine.GUIStyle,UnityEngine.GUIStyle) (at /Users/bokken/build/output/unity/unity/Editor/Mono/GUI/DockArea.cs:948)
+UnityEditor.DockArea:DrawTabs (UnityEngine.Rect) (at /Users/bokken/build/output/unity/unity/Editor/Mono/GUI/DockArea.cs:443)
+UnityEditor.DockArea:OldOnGUI () (at /Users/bokken/build/output/unity/unity/Editor/Mono/GUI/DockArea.cs:411)
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/IMGUIContainer.cs:387)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/IMGUIContainer.cs:716)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,System.Action,bool) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/IMGUIContainer.cs:685)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,bool) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/IMGUIContainer.cs:678)
+UnityEngine.UIElements.IMGUIContainer:SendEventToIMGUIRaw (UnityEngine.UIElements.EventBase,bool,bool) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/IMGUIContainer.cs:634)
+UnityEngine.UIElements.IMGUIContainer:SendEventToIMGUI (UnityEngine.UIElements.EventBase,bool,bool) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/IMGUIContainer.cs:623)
+UnityEngine.UIElements.IMGUIContainer:HandleEventBubbleUp (UnityEngine.UIElements.EventBase) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/IMGUIContainer.cs:780)
+UnityEngine.UIElements.EventDispatchUtilities:HandleEventAcrossPropagationPathWithCompatibilityEvent (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.UIElements.VisualElement,bool) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:325)
+UnityEngine.UIElements.EventDispatchUtilities:DispatchToElementUnderPointerOrPanelRoot (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,int,UnityEngine.Vector2) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:532)
+UnityEngine.UIElements.EventDispatchUtilities:DispatchToCapturingElementOrElementUnderPointer (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,int,UnityEngine.Vector2) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:569)
+UnityEngine.UIElements.PointerDownEvent:Dispatch (UnityEngine.UIElements.BaseVisualElementPanel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/PointerEvents.cs:1440)
+UnityEngine.UIElements.EventDispatcher:ProcessEvent (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:420)
+UnityEngine.UIElements.EventDispatcher:Dispatch (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.UIElements.DispatchMode) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:216)
+UnityEngine.UIElements.BaseVisualElementPanel:SendEvent (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.DispatchMode) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Panel.cs:788)
+UnityEditor.UIElements.EditorEventDispatchUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.Event) (at /Users/bokken/build/output/unity/unity/Modules/UIElementsEditor/EditorEventDispatchUtility.cs:89)
+UnityEditor.UIElements.DefaultWindowBackend:ProcessEvent (UnityEngine.Event) (at /Users/bokken/build/output/unity/unity/Modules/UIElementsEditor/WindowBackends/DefaultWindowBackend.cs:114)
+UnityEditor.GUIView:ProcessEvent (UnityEngine.EntityId,intptr,bool&) (at /Users/bokken/build/output/unity/unity/Editor/Mono/GUIView.cs:70)
+
+(Filename: Assets/PluginYourGames/Scripts/Basic/YG2.cs Line: 181)
+
+Curl error 35: Cert verify failed. Certificate could not be verified (either omitted or unsupported). UnityTls error code: 7
+2026-11-06 20:09:33.809 Unity[6015:251480] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7b021d9680 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+<color=#ffffff>Gameplay Start</color>
+<color=#6b6b6b>Assets/Users/kulikovsemyon/Documents/GitHub/Kapibara/Assets/PluginYourGames/Scripts/Basic/GameplayAPI.cs: 23</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+YG.YG2:Message (string) (at Assets/PluginYourGames/Scripts/Basic/YG2.cs:181)
+YG.YG2:GameplayStart (bool) (at Assets/PluginYourGames/Scripts/Basic/GameplayAPI.cs:23)
+Capybara67.Idle.CapyIdleGame:PlatformPlaying (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:158)
+Capybara67.Idle.CapyIdleGame:Suspend (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:141)
+Capybara67.Idle.CapyIdleGame:OnApplicationFocus (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:135)
+UnityEditor.PlayModeView:SetFocus (bool) (at /Users/bokken/build/output/unity/unity/Editor/Mono/PlayModeView/PlayModeView.cs:514)
+UnityEditor.GameView:OnFocus () (at /Users/bokken/build/output/unity/unity/Editor/Mono/GameView/GameView.cs:410)
+UnityEditor.HostView:RegisterSelectedPane (bool) (at /Users/bokken/build/output/unity/unity/Editor/Mono/HostView.cs:624)
+UnityEditor.HostView:SetActualViewInternal (UnityEditor.EditorWindow,bool) (at /Users/bokken/build/output/unity/unity/Editor/Mono/HostView.cs:131)
+UnityEditor.DockArea:SetSelectedPrivate (int,bool) (at /Users/bokken/build/output/unity/unity/Editor/Mono/GUI/DockArea.cs:118)
+UnityEditor.DockArea:set_selected (int) (at /Users/bokken/build/output/unity/unity/Editor/Mono/GUI/DockArea.cs:109)
+UnityEditor.DockArea:DragTab (UnityEngine.Rect,single,UnityEngine.GUIStyle,UnityEngine.GUIStyle) (at /Users/bokken/build/output/unity/unity/Editor/Mono/GUI/DockArea.cs:948)
+UnityEditor.DockArea:DrawTabs (UnityEngine.Rect) (at /Users/bokken/build/output/unity/unity/Editor/Mono/GUI/DockArea.cs:443)
+UnityEditor.DockArea:OldOnGUI () (at /Users/bokken/build/output/unity/unity/Editor/Mono/GUI/DockArea.cs:411)
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/IMGUIContainer.cs:387)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/IMGUIContainer.cs:716)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,System.Action,bool) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/IMGUIContainer.cs:685)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,bool) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/IMGUIContainer.cs:678)
+UnityEngine.UIElements.IMGUIContainer:SendEventToIMGUIRaw (UnityEngine.UIElements.EventBase,bool,bool) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/IMGUIContainer.cs:634)
+UnityEngine.UIElements.IMGUIContainer:SendEventToIMGUI (UnityEngine.UIElements.EventBase,bool,bool) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/IMGUIContainer.cs:623)
+UnityEngine.UIElements.IMGUIContainer:HandleEventBubbleUp (UnityEngine.UIElements.EventBase) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/IMGUIContainer.cs:780)
+UnityEngine.UIElements.EventDispatchUtilities:HandleEventAcrossPropagationPathWithCompatibilityEvent (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.UIElements.VisualElement,bool) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:325)
+UnityEngine.UIElements.EventDispatchUtilities:DispatchToElementUnderPointerOrPanelRoot (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,int,UnityEngine.Vector2) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:532)
+UnityEngine.UIElements.EventDispatchUtilities:DispatchToCapturingElementOrElementUnderPointer (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,int,UnityEngine.Vector2) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:569)
+UnityEngine.UIElements.PointerDownEvent:Dispatch (UnityEngine.UIElements.BaseVisualElementPanel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/PointerEvents.cs:1440)
+UnityEngine.UIElements.EventDispatcher:ProcessEvent (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:420)
+UnityEngine.UIElements.EventDispatcher:Dispatch (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.UIElements.DispatchMode) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:216)
+UnityEngine.UIElements.BaseVisualElementPanel:SendEvent (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.DispatchMode) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Panel.cs:788)
+UnityEditor.UIElements.EditorEventDispatchUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.Event) (at /Users/bokken/build/output/unity/unity/Modules/UIElementsEditor/EditorEventDispatchUtility.cs:89)
+UnityEditor.UIElements.DefaultWindowBackend:ProcessEvent (UnityEngine.Event) (at /Users/bokken/build/output/unity/unity/Modules/UIElementsEditor/WindowBackends/DefaultWindowBackend.cs:114)
+UnityEditor.GUIView:ProcessEvent (UnityEngine.EntityId,intptr,bool&) (at /Users/bokken/build/output/unity/unity/Editor/Mono/GUIView.cs:70)
+
+(Filename: Assets/PluginYourGames/Scripts/Basic/YG2.cs Line: 181)
+
+[Licensing::Client] Successfully resolved entitlement details
+<color=#ffffff>Gameplay Stop</color>
+<color=#6b6b6b>Assets/Users/kulikovsemyon/Documents/GitHub/Kapibara/Assets/PluginYourGames/Scripts/Basic/GameplayAPI.cs: 36</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+YG.YG2:Message (string) (at Assets/PluginYourGames/Scripts/Basic/YG2.cs:181)
+YG.YG2:GameplayStop (bool) (at Assets/PluginYourGames/Scripts/Basic/GameplayAPI.cs:36)
+Capybara67.Idle.CapyIdleGame:PlatformPlaying (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:158)
+Capybara67.Idle.CapyIdleGame:Suspend (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:137)
+Capybara67.Idle.CapyIdleGame:OnApplicationFocus (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:135)
+UnityEditor.PlayModeView:SetFocus (bool) (at /Users/bokken/build/output/unity/unity/Editor/Mono/PlayModeView/PlayModeView.cs:510)
+UnityEditor.GameView:OnLostFocus () (at /Users/bokken/build/output/unity/unity/Editor/Mono/GameView/GameView.cs:424)
+UnityEditor.HostView:OnLostFocus () (at /Users/bokken/build/output/unity/unity/Editor/Mono/HostView.cs:351)
+
+(Filename: Assets/PluginYourGames/Scripts/Basic/YG2.cs Line: 181)
+
+Starting new worker id: 1 with log in /Users/kulikovsemyon/Documents/GitHub/Kapibara/Logs/AssetImportWorkerHW1.log
+[Worker0] Imported GUID: 3f8fdb5ff8754dfcbd48a0918f53a7f7 - Path: Assets/Capybara67/Resources/Fonts/Nunito-ExtraBold.ttf - Importer: PreviewImporter -> (ImportResultId: '117464120c97415c6c3c53eb869b5e6d') in 0.686834917 seconds
+[Worker0] Imported GUID: dcbe5f606dab7ef428e0eaadc6061cf0 - Path: Assets/Capybara67/Resources/Fonts/LiberationSans-Bold.ttf - Importer: PreviewImporter -> (ImportResultId: '79e3f186100b5159aee19cb247c6fc9b') in 0.026293 seconds
+[Worker0] Imported GUID: 7ba07511553641c5a0e2d3a79ff233a6 - Path: Assets/Capybara67/Resources/Fonts/Nunito-SemiBold.ttf - Importer: PreviewImporter -> (ImportResultId: 'c9325452decedaff9b05efe58cb10f8a') in 0.020361541 seconds
+[Worker0] Imported GUID: 7dc6d6422188d0a4bacde602d6b08b64 - Path: Assets/Capybara67/Resources/Fonts/LiberationSans-Regular.ttf - Importer: PreviewImporter -> (ImportResultId: 'de81de4521eea781b67a95999848b5c7') in 0.021971834 seconds
+Worker ready: AssetImportWorkerHW1 1
+2026-11-06 20:09:52.019 Unity[6015:251480] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7b021da440 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+2026-11-06 20:10:04.896 Unity[6015:251480] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7b00156120 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+Server info request failed: The SSL connection could not be established, see inner exception.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+YG.EditorScr.Server/<ReadFileFromURL>d__12:MoveNext () (at Assets/PluginYourGames/Scripts/Server/Editor/Server.cs:168)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:InvokeMoveNext (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:Run ()
+System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation/<>c:<.cctor>b__7_0 (object)
+UnityEngine.UnitySynchronizationContext/WorkRequest:Invoke () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/UnitySynchronizationContext.cs:156)
+UnityEngine.UnitySynchronizationContext:Exec () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/UnitySynchronizationContext.cs:84)
+UnityEngine.UnitySynchronizationContext:ExecuteTasks () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/UnitySynchronizationContext.cs:110)
+
+(Filename: Assets/PluginYourGames/Scripts/Server/Editor/Server.cs Line: 168)
+
+Информация для PluginYG2 не была загружена из-за отсутствия Интернета или неверного URL-адреса.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+YG.EditorScr.Server/<LoadServerInfo>d__10:MoveNext () (at Assets/PluginYourGames/Scripts/Server/Editor/Server.cs:128)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:InvokeMoveNext (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:Run ()
+System.Threading.Tasks.AwaitTaskContinuation:InvokeAction (object)
+System.Threading.Tasks.AwaitTaskContinuation:RunCallback (System.Threading.ContextCallback,object,System.Threading.Tasks.Task&)
+System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run (System.Threading.Tasks.Task,bool)
+System.Threading.Tasks.Task:FinishContinuations ()
+System.Threading.Tasks.Task:FinishStageThree ()
+System.Threading.Tasks.Task`1<string>:TrySetResult (string)
+System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<string>:SetResult (string)
+YG.EditorScr.Server/<ReadFileFromURL>d__12:MoveNext () (at Assets/PluginYourGames/Scripts/Server/Editor/Server.cs:177)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:InvokeMoveNext (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:Run ()
+System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation/<>c:<.cctor>b__7_0 (object)
+UnityEngine.UnitySynchronizationContext/WorkRequest:Invoke () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/UnitySynchronizationContext.cs:156)
+UnityEngine.UnitySynchronizationContext:Exec () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/UnitySynchronizationContext.cs:84)
+UnityEngine.UnitySynchronizationContext:ExecuteTasks () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/UnitySynchronizationContext.cs:110)
+
+(Filename: Assets/PluginYourGames/Scripts/Server/Editor/Server.cs Line: 128)
+
+<color=#ffffff>Gameplay Start</color>
+<color=#6b6b6b>Assets/Users/kulikovsemyon/Documents/GitHub/Kapibara/Assets/PluginYourGames/Scripts/Basic/GameplayAPI.cs: 23</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+YG.YG2:Message (string) (at Assets/PluginYourGames/Scripts/Basic/YG2.cs:181)
+YG.YG2:GameplayStart (bool) (at Assets/PluginYourGames/Scripts/Basic/GameplayAPI.cs:23)
+Capybara67.Idle.CapyIdleGame:PlatformPlaying (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:158)
+Capybara67.Idle.CapyIdleGame:Suspend (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:141)
+Capybara67.Idle.CapyIdleGame:OnApplicationFocus (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:135)
+UnityEditor.PlayModeView:SetFocus (bool) (at /Users/bokken/build/output/unity/unity/Editor/Mono/PlayModeView/PlayModeView.cs:514)
+UnityEditor.GameView:OnFocus () (at /Users/bokken/build/output/unity/unity/Editor/Mono/GameView/GameView.cs:410)
+UnityEditor.HostView:OnFocus () (at /Users/bokken/build/output/unity/unity/Editor/Mono/HostView.cs:326)
+
+(Filename: Assets/PluginYourGames/Scripts/Basic/YG2.cs Line: 181)
+
+<color=#ffffff>Gameplay Stop</color>
+<color=#6b6b6b>Assets/Users/kulikovsemyon/Documents/GitHub/Kapibara/Assets/PluginYourGames/Scripts/Basic/GameplayAPI.cs: 36</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+YG.YG2:Message (string) (at Assets/PluginYourGames/Scripts/Basic/YG2.cs:181)
+YG.YG2:GameplayStop (bool) (at Assets/PluginYourGames/Scripts/Basic/GameplayAPI.cs:36)
+Capybara67.Idle.CapyIdleGame:PlatformPlaying (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:158)
+Capybara67.Idle.CapyIdleGame:Suspend (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:137)
+Capybara67.Idle.CapyIdleGame:OnApplicationFocus (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:135)
+UnityEditor.PlayModeView:SetFocus (bool) (at /Users/bokken/build/output/unity/unity/Editor/Mono/PlayModeView/PlayModeView.cs:510)
+UnityEditor.GameView:OnLostFocus () (at /Users/bokken/build/output/unity/unity/Editor/Mono/GameView/GameView.cs:424)
+UnityEditor.HostView:OnLostFocus () (at /Users/bokken/build/output/unity/unity/Editor/Mono/HostView.cs:351)
+
+(Filename: Assets/PluginYourGames/Scripts/Basic/YG2.cs Line: 181)
+
+<color=#ffffff>Gameplay Start</color>
+<color=#6b6b6b>Assets/Users/kulikovsemyon/Documents/GitHub/Kapibara/Assets/PluginYourGames/Scripts/Basic/GameplayAPI.cs: 23</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+YG.YG2:Message (string) (at Assets/PluginYourGames/Scripts/Basic/YG2.cs:181)
+YG.YG2:GameplayStart (bool) (at Assets/PluginYourGames/Scripts/Basic/GameplayAPI.cs:23)
+Capybara67.Idle.CapyIdleGame:PlatformPlaying (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:158)
+Capybara67.Idle.CapyIdleGame:Suspend (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:141)
+Capybara67.Idle.CapyIdleGame:OnApplicationFocus (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:135)
+UnityEditor.PlayModeView:SetFocus (bool) (at /Users/bokken/build/output/unity/unity/Editor/Mono/PlayModeView/PlayModeView.cs:514)
+UnityEditor.GameView:OnFocus () (at /Users/bokken/build/output/unity/unity/Editor/Mono/GameView/GameView.cs:410)
+UnityEditor.HostView:OnFocus () (at /Users/bokken/build/output/unity/unity/Editor/Mono/HostView.cs:326)
+
+(Filename: Assets/PluginYourGames/Scripts/Basic/YG2.cs Line: 181)
+
+Curl error 35: Cert verify failed. Certificate could not be verified (either omitted or unsupported). UnityTls error code: 7
+<color=#ffffff>Gameplay Stop</color>
+<color=#6b6b6b>Assets/Users/kulikovsemyon/Documents/GitHub/Kapibara/Assets/PluginYourGames/Scripts/Basic/GameplayAPI.cs: 36</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+YG.YG2:Message (string) (at Assets/PluginYourGames/Scripts/Basic/YG2.cs:181)
+YG.YG2:GameplayStop (bool) (at Assets/PluginYourGames/Scripts/Basic/GameplayAPI.cs:36)
+Capybara67.Idle.CapyIdleGame:PlatformPlaying (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:158)
+Capybara67.Idle.CapyIdleGame:Suspend (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:137)
+Capybara67.Idle.CapyIdleGame:OnApplicationFocus (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:135)
+UnityEditor.PlayModeView:SetFocus (bool) (at /Users/bokken/build/output/unity/unity/Editor/Mono/PlayModeView/PlayModeView.cs:510)
+UnityEditor.GameView:OnLostFocus () (at /Users/bokken/build/output/unity/unity/Editor/Mono/GameView/GameView.cs:424)
+UnityEditor.HostView:OnLostFocus () (at /Users/bokken/build/output/unity/unity/Editor/Mono/HostView.cs:351)
+
+(Filename: Assets/PluginYourGames/Scripts/Basic/YG2.cs Line: 181)
+
+2026-11-06 20:10:33.175 Unity[6015:251480] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7b021cc5a0 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+Thread 0x7155847000 may have been prematurely finalized
+Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.544 ms
+	Integration:            21.530 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.014 ms
+	Total Operation Time:   22.088 ms
+Unloading 6955 unused Assets / (21.0 MB). Loaded Objects now: 10078.
+Memory consumption went from 377.8 MB to 356.8 MB.
+Total: 48.086583 ms (FindLiveObjects: 1.915167 ms CreateObjectMapping: 0.484333 ms MarkObjects: 37.308583 ms  DeleteObjects: 8.216375 ms)
+
+[ScriptCompilation] Requested script compilation because: Player settings modified
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-TZCS-E2AQ-3256-48K7-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 10170827008732-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Starting: /Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/Resources/BuildPipeline/bee_backend --ipc --defer-dag-verification --dagfile="Library/Bee/2000b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: /Users/kulikovsemyon/Documents/GitHub/Kapibara
+ExitCode: 0 Duration: 0s445ms
+[ 877/1188  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.41 seconds), 1 items updated, 1188 evaluated
+Curl error 35: Cert verify failed. Certificate could not be verified (either omitted or unsupported). UnityTls error code: 7
+Reloading assemblies after finishing script compilation.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Total cache size 267193146
+Total cache size after purge 267193146, took 00:00:00.2062593
+Thread 0x7150507000 may have been prematurely finalized
+<CFData 0x7afead86e0 [0x1ee03af70]>{length = 6, capacity = 6, bytes = 0xbcd074a79515}
+Refreshing native plugins compatible for Editor in 3.51 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+2026-11-06 20:10:43.656 Unity[6015:251480] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7b021c72a0 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.607 seconds
+Domain Reload Profiling: 2391ms
+	BeginReloadAssembly (490ms)
+		DisableScriptedObjects (72ms)
+		CreateAndSetChildDomain (239ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (42ms)
+	LoadAllAssembliesAndSetupDomain (228ms)
+		LoadAssemblies (149ms)
+		TypeCache.Refresh (12ms)
+		AnalyzeDomain (24ms)
+			ResolveRequiredComponents (19ms)
+	FinalizeReload (1607ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (189ms)
+			ProcessInitializeOnLoadAttributes (265ms)
+			ProcessInitializeOnLoadMethodAttributes (63ms)
+		AwakeInstancesAfterBackupRestoration (520ms)
+
+Asset Pipeline Refresh (id=b6d0f41caf3c6494491a34d2725a594d): Total: 2.677 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1775 ms
+		Asset DB Callback time: managed=26 ms, native=0 ms
+		Scripting: domain reloads=1, domain reload time=871 ms, compile time=1 ms, other=0 ms
+		Project Asset Count: scripts=1761, non-scripts=3487
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 1.465ms
+	ApplyChangesToAssetFolders: 0.259ms
+	Collect global state as custom dependencies: 3.630ms
+	ProcessAssetsWithTransientArtifactChanges: 0.375ms
+	CategorizeAssets: 77.828ms
+	CompileScripts: 1.379ms
+	ImportOutOfDateAssets: 1617.676ms (1615.258ms without children)
+		CollectScriptTypesHashes: 1.150ms
+		ReloadNativeAssets: 1.016ms
+		UnloadImportedAssets: 0.134ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.804ms
+		ImportSchedulerStart: 0.438ms
+	PostProcessAllAssets: 26.925ms
+		MonoPostProcessAllAssets: 26.923ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 204.813ms
+			AssetPostprocessor.OnPostprocessAllAssets 88.199ms
+			PostProcessor.OnPostprocessAllAssets 55.230ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 38.303ms
+			MaterialPostprocessor.OnPostprocessAllAssets 38.140ms
+			AssetChangedListener.OnPostprocessAllAssets 33.120ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 24.403ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 22.365ms
+			UtilityWindowPostProcessor.OnPostprocessAllAssets 12.667ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 9.283ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 8.319ms
+			SyncVS.PostprocessSyncProject 6.108ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.796ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.349ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.228ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 1.189ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.617ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.615ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.487ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.476ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.456ms
+			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.453ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.404ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.377ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.376ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.333ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.275ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.249ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.224ms
+			AssetProcessor.OnPostprocessAllAssets 0.201ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.179ms
+			SpriteLibraryAssetPostprocessor.OnPostprocessAllAssets 0.147ms
+			AssetEvents.OnPostprocessAllAssets 0.143ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.130ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.102ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.102ms
+			PSDImportPostProcessor.OnPostprocessAllAssets 0.096ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.094ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.069ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.067ms
+			PSDImporterAssetPostProcessor.OnPostprocessAllAssets 0.058ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.056ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.497ms
+	UnloadStreamsBegin: 0.094ms
+	PersistCurrentRevisions: 0.158ms
+	GenerateScriptTypeHashes: 2.660ms
+	GenerateScriptTypeSerializationHashes: 4.904ms
+	Untracked: 942.172ms
+
+[Licensing::Client] Successfully resolved entitlement details
+SpriteAtlasPacking completed in 0.010341 sec
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.945 ms
+	Integration:            378.834 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.014 ms
+	Total Operation Time:   379.794 ms
+<color=#ffffff>Gameplay Start</color>
+<color=#6b6b6b>Assets/Users/kulikovsemyon/Documents/GitHub/Kapibara/Assets/PluginYourGames/Scripts/Basic/GameplayAPI.cs: 23</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+YG.YG2:Message (string) (at Assets/PluginYourGames/Scripts/Basic/YG2.cs:181)
+YG.YG2:GameplayStart (bool) (at Assets/PluginYourGames/Scripts/Basic/GameplayAPI.cs:23)
+Capybara67.Idle.CapyIdleGame:PlatformPlaying (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:158)
+Capybara67.Idle.CapyIdleGame:PlatformReady () (at Assets/Capybara67/Idle/CapyIdleGame.cs:153)
+Capybara67.Idle.CapyIdleGame:BindPlatform () (at Assets/Capybara67/Idle/CapyIdleGame.cs:148)
+Capybara67.Idle.CapyIdleGame:Start () (at Assets/Capybara67/Idle/CapyIdleGame.cs:73)
+
+(Filename: Assets/PluginYourGames/Scripts/Basic/YG2.cs Line: 181)
+
+[Licensing::Client] Successfully resolved entitlement details
+2026-11-06 20:10:46.336 Unity[6015:251480] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7b00c40fa0 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+[Licensing::Client] Successfully resolved entitlement details
+<color=#ffffff>Gameplay Stop</color>
+<color=#6b6b6b>Assets/Users/kulikovsemyon/Documents/GitHub/Kapibara/Assets/PluginYourGames/Scripts/Basic/GameplayAPI.cs: 36</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+YG.YG2:Message (string) (at Assets/PluginYourGames/Scripts/Basic/YG2.cs:181)
+YG.YG2:GameplayStop (bool) (at Assets/PluginYourGames/Scripts/Basic/GameplayAPI.cs:36)
+Capybara67.Idle.CapyIdleGame:PlatformPlaying (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:158)
+Capybara67.Idle.CapyIdleGame:Suspend (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:137)
+Capybara67.Idle.CapyIdleGame:OnApplicationFocus (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:135)
+UnityEditor.PlayModeView:SetFocus (bool) (at /Users/bokken/build/output/unity/unity/Editor/Mono/PlayModeView/PlayModeView.cs:510)
+UnityEditor.GameView:OnLostFocus () (at /Users/bokken/build/output/unity/unity/Editor/Mono/GameView/GameView.cs:424)
+UnityEditor.HostView:OnLostFocus () (at /Users/bokken/build/output/unity/unity/Editor/Mono/HostView.cs:351)
+UnityEditor.GUIView:Focus ()
+UnityEditor.EditorWindow:Close () (at /Users/bokken/build/output/unity/unity/Editor/Mono/EditorWindow.cs:1115)
+Unity.PlasticSCM.Editor.UI.CloseWindowIfOpened:UVCS () (at ./Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4/Editor/UI/CloseWindowIfOpened.cs:25)
+Unity.PlasticSCM.Editor.SwitchUVCSPlugin:Off (Unity.PlasticSCM.Editor.UVCSPlugin) (at ./Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4/Editor/SwitchUVCSPlugin.cs:37)
+Unity.PlasticSCM.Editor.Settings.UVCSProjectSettingsProvider:OnDeactivate () (at ./Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4/Editor/Settings/UVCSProjectSettingsProvider.cs:67)
+UnityEditor.VersionControl.VersionControlManager:Deactivate () (at /Users/bokken/build/output/unity/unity/Editor/Mono/VersionControl/Common/VersionControlManager.cs:148)
+UnityEditor.VersionControl.Provider:UpdateSettings ()
+UnityEditor.VersionControl.VersionControlManager:SetVersionControl (string) (at /Users/bokken/build/output/unity/unity/Editor/Mono/VersionControl/Common/VersionControlManager.cs:100)
+UnityEditor.VersionControl.VersionControlManager:ValidateVersionControlMode () (at /Users/bokken/build/output/unity/unity/Editor/Mono/VersionControl/Common/VersionControlManager.cs:55)
+UnityEditor.EditorApplication:Internal_CallDelayFunctions () (at /Users/bokken/build/output/unity/unity/Editor/Mono/EditorApplication.cs:427)
+
+(Filename: Assets/PluginYourGames/Scripts/Basic/YG2.cs Line: 181)
+
+[Licensing::Client] Successfully resolved entitlement details
+<color=#ffffff>Gameplay Start</color>
+<color=#6b6b6b>Assets/Users/kulikovsemyon/Documents/GitHub/Kapibara/Assets/PluginYourGames/Scripts/Basic/GameplayAPI.cs: 23</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+YG.YG2:Message (string) (at Assets/PluginYourGames/Scripts/Basic/YG2.cs:181)
+YG.YG2:GameplayStart (bool) (at Assets/PluginYourGames/Scripts/Basic/GameplayAPI.cs:23)
+Capybara67.Idle.CapyIdleGame:PlatformPlaying (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:158)
+Capybara67.Idle.CapyIdleGame:Suspend (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:141)
+Capybara67.Idle.CapyIdleGame:OnApplicationFocus (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:135)
+UnityEditor.PlayModeView:SetFocus (bool) (at /Users/bokken/build/output/unity/unity/Editor/Mono/PlayModeView/PlayModeView.cs:514)
+UnityEditor.GameView:OnFocus () (at /Users/bokken/build/output/unity/unity/Editor/Mono/GameView/GameView.cs:410)
+UnityEditor.HostView:OnFocus () (at /Users/bokken/build/output/unity/unity/Editor/Mono/HostView.cs:326)
+
+(Filename: Assets/PluginYourGames/Scripts/Basic/YG2.cs Line: 181)
+
+2026-11-06 20:11:01.836 Unity[6015:251480] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7b021c7980 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+<color=#ffffff>Gameplay Stop</color>
+<color=#6b6b6b>Assets/Users/kulikovsemyon/Documents/GitHub/Kapibara/Assets/PluginYourGames/Scripts/Basic/GameplayAPI.cs: 36</color>
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+YG.YG2:Message (string) (at Assets/PluginYourGames/Scripts/Basic/YG2.cs:181)
+YG.YG2:GameplayStop (bool) (at Assets/PluginYourGames/Scripts/Basic/GameplayAPI.cs:36)
+Capybara67.Idle.CapyIdleGame:PlatformPlaying (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:158)
+Capybara67.Idle.CapyIdleGame:Suspend (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:137)
+Capybara67.Idle.CapyIdleGame:OnApplicationFocus (bool) (at Assets/Capybara67/Idle/CapyIdleGame.cs:135)
+UnityEditor.PlayModeView:SetFocus (bool) (at /Users/bokken/build/output/unity/unity/Editor/Mono/PlayModeView/PlayModeView.cs:510)
+UnityEditor.GameView:OnLostFocus () (at /Users/bokken/build/output/unity/unity/Editor/Mono/GameView/GameView.cs:424)
+UnityEditor.HostView:OnLostFocus () (at /Users/bokken/build/output/unity/unity/Editor/Mono/HostView.cs:351)
+
+(Filename: Assets/PluginYourGames/Scripts/Basic/YG2.cs Line: 181)
+
+Thread 0x714f407000 may have been prematurely finalized
+Unloading 8 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.521 ms
+	Integration:            14.741 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.008 ms
+	Total Operation Time:   15.271 ms
+Unloading 75 unused Assets / (0.5 MB). Loaded Objects now: 10038.
+Memory consumption went from 348.8 MB to 348.3 MB.
+Total: 32.141292 ms (FindLiveObjects: 0.648042 ms CreateObjectMapping: 0.167000 ms MarkObjects: 28.644875 ms  DeleteObjects: 2.523583 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-TZCS-E2AQ-3256-48K7-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 10170827008732-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Curl error 35: Cert verify failed. Certificate could not be verified (either omitted or unsupported). UnityTls error code: 7
+Curl error 35: Cert verify failed. Certificate could not be verified (either omitted or unsupported). UnityTls error code: 7
+Curl error 35: Cert verify failed. Certificate could not be verified (either omitted or unsupported). UnityTls error code: 7
+Curl error 35: Cert verify failed. Certificate could not be verified (either omitted or unsupported). UnityTls error code: 7
+Curl error 35: Cert verify failed. Certificate could not be verified (either omitted or unsupported). UnityTls error code: 7
+Curl error 35: Cert verify failed. Certificate could not be verified (either omitted or unsupported). UnityTls error code: 7
+Curl error 35: Cert verify failed. Certificate could not be verified (either omitted or unsupported). UnityTls error code: 7
+Curl error 35: Cert verify failed. Certificate could not be verified (either omitted or unsupported). UnityTls error code: 7
+Curl error 35: Cert verify failed. Certificate could not be verified (either omitted or unsupported). UnityTls error code: 7
+Curl error 35: Cert verify failed. Certificate could not be verified (either omitted or unsupported). UnityTls error code: 7
+Curl error 35: Cert verify failed. Certificate could not be verified (either omitted or unsupported). UnityTls error code: 7
+Curl error 35: Cert verify failed. Certificate could not be verified (either omitted or unsupported). UnityTls error code: 7
+Curl error 35: Cert verify failed. Certificate could not be verified (either omitted or unsupported). UnityTls error code: 7
+Curl error 35: Cert verify failed. Certificate could not be verified (either omitted or unsupported). UnityTls error code: 7
+Curl error 6: Could not resolve: cdp.cloud.unity3d.com:443
+Curl error 35: Cert verify failed. Certificate could not be verified (either omitted or unsupported). UnityTls error code: 7
+
+Asset Pipeline Refresh (id=81a113b0d49164d98a61a02bea2f0738): Total: 0.404 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=400 ms
+		Asset DB Callback time: managed=0 ms, native=3 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=1761, non-scripts=3487
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 1
+	InvokeCustomDependenciesCallbacks: 0.196ms
+	InvokePackagesCallback: 3.398ms
+	ApplyChangesToAssetFolders: 0.305ms
+	Scan: 386.126ms
+	Collect global state as custom dependencies: 3.025ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.809ms
+	UnloadStreamsBegin: 2.352ms
+	UnloadStreamsEnd: 0.083ms
+	Untracked: 5.466ms
+
+Importing 'GUID: 00000000000000004000000000000000 - Path: ProjectSettings/ProjectSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000004000000000000000' -> (Import Result ID: '7a1e3f3214c6a73044bd3b86af46a5fb') in 0.030 seconds [static dependencies only]. Details - ImportResultOutputID=054c890a8f4b6dddbea933bc5e4b7df4 DependenciesID=eea28dae1afb8b9848951390659350f0 StaticDependenciesID=10e6572115c9aebed1e6e3a049eba76b 
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: 'ad6ca2034549a8dd6f88c2e2fb528c97') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=1aedbe56ae62f321fe459982db2fa012 StaticDependenciesID=e9a43e809c5953780a851aff477bfce8 
+Importing 'GUID: 2302ea2f790158044812207aca41bd27 - Path: Assets/Resources/DOTweenSettings.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 2302ea2f790158044812207aca41bd27' -> (Import Result ID: '474a6ca60d544a29a137a54261427042') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=ddb6282b51d88329b11c38943c1f0030 DependenciesID=ec38eba86a1e6fc0d16a240dd31d7ae7 StaticDependenciesID=fc19069a01d074b35f094cbd21665d19 
+Asset Pipeline Refresh (id=b62900753c7e941b687e124e8323d5a6): Total: 0.120 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+MonoPathRemapper: Attempts to remap: 142589; Successful remaps: 24264
+Thread 0x71274ab000 may have been prematurely finalized
+Serialized file version minimum: 23, current 23
+[LAYOUT] About to save layout /Users/kulikovsemyon/Documents/GitHub/Kapibara/UserSettings/Layouts/default-6000.dwlt
+[LAYOUT] About to save layout /Users/kulikovsemyon/Library/Preferences/Unity/Editor-5.x/Layouts/current/default-6000.dwlt
+Thread 0x17f8bb000 may have been prematurely finalized
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Thread 0x1705a7000 may have been prematurely finalized
+Thread 0x17051b000 may have been prematurely finalized
+Thread 0x17048f000 may have been prematurely finalized
+Thread 0x170633000 may have been prematurely finalized
+Thread 0x17074b000 may have been prematurely finalized
+Thread 0x1706bf000 may have been prematurely finalized
+Thread 0x170863000 may have been prematurely finalized
+Thread 0x1708ef000 may have been prematurely finalized
+Thread 0x1707d7000 may have been prematurely finalized
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+[Licensing::IpcConnector] LicenseClient-kulikovsemyon-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-kulikovsemyon channel disconnected successfully.
+Shut down UDS service system complete
+Thread 0x17ddc7000 may have been prematurely finalized
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+debugger-agent: Unable to listen on 86
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1793982286199,"processId":6015,"allocatedMemory":14131147,"memoryLabels":[{"Default":236753},{"Permanent":15672},{"Thread":1052056},{"Manager":812950},{"VertexData":8},{"Geometry":408},{"Texture":24},{"Shader":857261},{"Material":212},{"GfxDevice":45384},{"GfxThread":3520},{"Animation":968},{"FreeType":8},{"FontEngine":736},{"Physics":2002},{"Physics2D":16},{"Serialization":17648},{"Input":43216},{"JobScheduler":448},{"TextLib":19395},{"Mono":56},{"MonoCode":144},{"ScriptingNativeRuntime":155024},{"BaseObject":59696},{"Resource":1460},{"Renderer":2736},{"Transform":4693},{"File":10554},{"WebCam":32},{"Culling":32},{"Terrain":11346},{"Wind":24},{"String":824064},{"StaticString":3808},{"Utility":2692032},{"Curl":1388},{"PoolAlloc":2104},{"AI":80},{"TypeTree":19653},{"ScriptManager":25312},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7240},{"Director":8288},{"CloudService":7872},{"WebRequest":520},{"VR":49426},{"SceneManager":616},{"Video":2112},{"LazyScriptCache":32},{"NativeArray":2808},{"Camera":1177},{"Secure":9945},{"SerializationCache":9704},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57504},{"StaticSafetyDebugInfo":278528},{"Baselib":16},{"Analytics":568},{"Hierarchy":1492},{"UIElements":40},{"CoreStats":14536},{"Identifiers":7152},{"Gui":1105257},{"EditorUtility":600688},{"VersionControl":8},{"Undo":939},{"AssetDatabase":4969279},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":38128},{"Upm":1788},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"HubClient":848},{"LocalIPC":212},{"ProfilerEditor":9738},{"CoreBusinessMetrics":3205},{"Windowing":416},{"TLS":3485},{"Licensing":992},{"AssetReference":32},{"IPCStream":7003}]}

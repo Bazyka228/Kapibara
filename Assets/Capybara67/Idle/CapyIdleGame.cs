@@ -39,7 +39,7 @@ namespace Capybara67.Idle
         CapyTweenDriver tweens;
         Tween pageTween;
         CanvasGroup pageOpacity;
-        public bool PresentationPaused=>suspended||platformPaused||adPending;
+        public bool PresentationPaused=>suspended||platformPaused||adPending||interstitialWarning;
         public CapyTweenDriver Tweens=>tweens;
         AudioSource audioSource;AudioClip careClip,feedClip,evolveClip;
         float refreshAge,saveAge,reactionAge=10,noticeAge;
@@ -62,10 +62,10 @@ namespace Capybara67.Idle
 #endif
             if(loaded&&Model!=null)BindAutoAds();
         }
-        void OnDisable(){PauseAudio();UnbindAutoAds();CancelCareGestures();if(loaded&&Model!=null)Save();}
+        void OnDisable(){CloseInterstitialWarning();PauseAudio();UnbindAutoAds();CancelCareGestures();if(loaded&&Model!=null)Save();}
         void Start(){
             regular=Resources.Load<Font>("Fonts/Nunito-SemiBold")??Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");bold=Resources.Load<Font>("Fonts/Nunito-ExtraBold")??regular;
-            Load();InitializeAudio();
+            Load();ApplyGameLanguage();InitializeAudio();
             tweens=GetComponent<CapyTweenDriver>();if(!tweens)tweens=gameObject.AddComponent<CapyTweenDriver>();
             tweens.Initialize(this);
             BuildUI();loaded=true;if(Model.S.starter)toast="С возвращением! Капибара рада тебя видеть";offlineAward=Model.Arrive(Utc);Model.RefreshDay(Date);Save();
@@ -92,6 +92,7 @@ namespace Capybara67.Idle
         public void Save(){if(Model==null)return;if(!suspended&&!platformPaused)Model.Stamp(Utc);string json=JsonUtility.ToJson(Model.S);PlayerPrefs.SetString(PersistenceKey,json);PlayerPrefs.SetString(PersistenceKey+".backup",json);PlayerPrefs.Save();saveAge=0;}
         void Update(){
             CheckAutoAdLoading();
+            TickInterstitial();
             UpdateAudioState();
             if(!loaded||Model==null)return;float dt=Mathf.Min(Time.unscaledDeltaTime,1);
             if(!PresentationPaused){Model.Tick(dt);saveAge+=dt;reactionAge+=dt;noticeAge+=dt;
@@ -150,6 +151,7 @@ namespace Capybara67.Idle
         }
         void PlatformReady(){
 #if PLUGIN_YG_2
+            ApplyGameLanguage();
             YG2.GameReadyAPI();PlatformPlaying(!suspended&&!platformPaused);
 #endif
         }
@@ -164,7 +166,7 @@ namespace Capybara67.Idle
             YG2.onPauseGame-=PlatformPause;YG2.onGetSDKData-=PlatformReady;if(YG2.isSDKEnabled)YG2.GameplayStop();
 #endif
         }
-        // Only the explicitly requested autoclicker uses rewarded ads; no automatic ads.
+        // Rewarded ads remain opt-in; timed interstitials use a separate safe-break gate.
         // Premium food is obtainable through the calendar without advertising.
         static string Number(double value)=>value>=1e9?(value/1e9).ToString("0.#")+" млрд":value>=1e6?(value/1e6).ToString("0.#")+" млн":value>=10000?(value/1000).ToString("0.#")+" тыс":value.ToString(value<10?"0.#":"0");
         static Color C(string hex){ColorUtility.TryParseHtmlString("#"+hex,out var c);return c;}
@@ -281,7 +283,7 @@ namespace Capybara67.Idle
             Button(panel,"Motion setting","МЕНЬШЕ ДВИЖЕНИЯ: "+(Model.S.calm?"ВКЛ.":"ВЫКЛ."),24,297,432,70,()=>{Model.S.calm=!Model.S.calm;Save();Show("settings");},size:22);
             Button(panel,"Meme setting","МЕМНЫЙ ВИД: "+(Model.S.memeVisuals?"ВКЛ.":"ВЫКЛ."),24,383,432,70,()=>{Model.S.memeVisuals=!Model.S.memeVisuals;Save();Show("settings");},size:22);
             Button(panel,"Surprise ads setting","ВИДЕО ДЛЯ ДЕРЕВА: "+(Model.S.surpriseAds?"ВКЛ.":"ВЫКЛ."),24,469,432,70,()=>{Model.S.surpriseAds=!Model.S.surpriseAds;Save();Show("settings");},size:22);
-            Label(panel,"Settings info","Тапай — получай монеты.\nТвои вещи сохраняются.\nПрогресс — на этом устройстве.",32,550,416,185,22,"C9BCD8",TextAnchor.MiddleCenter);
+            BuildLanguageSettings();
             Button(panel,"Settings done","ГОТОВО",24,750,432,76,()=>Show("home"),"55E6C1",25);
         }
     }

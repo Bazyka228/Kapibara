@@ -7,6 +7,8 @@ namespace Capybara67.Idle
         // Additive presentation flag. Existing profiles are excluded by the loader,
         // not by guessing whether they have already earned/spent any currency.
         public bool birthIntroSeen;
+        // Empty means platform language; old profiles keep automatic selection.
+        public string languageOverride="";
         public bool birthNamePending;
         public string petName="Капи";
         public int wardrobeVersion;

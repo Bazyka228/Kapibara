@@ -1,0 +1,66 @@
+[2026-11-06T18:55:28.013Z][INFO] Command-line: /Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/Helpers/PackageManager/Server/UnityPackageManager server -s 7911 --ipc-path /tmp/Unity-Upm-7911.sock -l 2 --log-file /Users/kulikovsemyon/Documents/GitHub/Kapibara/Logs/upm.log
+[2026-11-06T18:55:28.026Z][INFO] IPC server started (IPC path=/tmp/Unity-Upm-7911.sock).
+[2026-11-06T18:55:28.027Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-7911.
+[2026-11-06T18:55:29.639Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-06T18:55:29.763Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-06T18:55:29.763Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-06T18:55:29.784Z][INFO] config:project:get-registries --> 200 (21 ms)
+[2026-11-06T18:55:29.844Z][INFO] project:list-packages --> 200 (205 ms)
+[2026-11-06T18:55:29.925Z][INFO] project:list-packages --> 200 (162 ms)
+[2026-11-06T18:55:38.500Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-06T18:55:38.532Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-06T18:55:38.647Z][INFO] project:list-packages --> 200 (148 ms)
+[2026-11-06T18:55:38.713Z][INFO] project:list-packages --> 200 (181 ms)
+[2026-11-06T18:55:38.762Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-06T18:55:38.857Z][INFO] project:list-packages --> 200 (95 ms)
+[2026-11-06T18:55:38.940Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-06T18:55:38.942Z][INFO] config:project:get-registries --> 200 (2 ms)
+[2026-11-06T18:55:39.446Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-06T18:55:41.616Z][INFO] packages:get-packageinfo --> 200 (2170 ms)
+[2026-11-06T18:55:42.307Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-06T18:55:42.409Z][INFO] project:list-packages --> 200 (102 ms)
+[2026-11-06T18:55:42.662Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-06T18:55:42.679Z][INFO] packages:get-packageinfo --> 200 (17 ms)
+[2026-11-06T18:55:45.072Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-06T18:55:45.098Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-06T18:55:45.228Z][INFO] project:list-packages --> 200 (156 ms)
+[2026-11-06T18:55:45.282Z][INFO] project:list-packages --> 200 (184 ms)
+[2026-11-06T18:55:45.292Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-06T18:55:45.362Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-06T18:55:45.368Z][INFO] config:project:get-registries --> 200 (6 ms)
+[2026-11-06T18:55:45.391Z][INFO] project:list-packages --> 200 (99 ms)
+[2026-11-06T18:55:45.438Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-06T18:55:45.453Z][INFO] packages:get-packageinfo --> 200 (15 ms)
+[2026-11-06T18:55:50.047Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-06T18:55:50.058Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-06T18:55:50.178Z][INFO] project:list-packages --> 200 (120 ms)
+[2026-11-06T18:55:56.198Z][INFO] project:list-packages --> 200 (6151 ms)
+[2026-11-06T18:56:41.805Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-06T18:56:43.724Z][INFO] packages:get-packageinfo --> 200 (1919 ms)
+[2026-11-06T18:59:10.246Z][INFO] Received shutdown request (SIGTERM), shutting down Unity Package Manager

@@ -1,5 +1,10 @@
 {
-    "stringPrefs": [],
+    "stringPrefs": [
+        {
+            "key": "SelectModuleToggle_YG2",
+            "value": "Localization;InterstitialAdv;RewardedAdv;EnvirData;Authorization;Payments;Storage;PluginYG2"
+        }
+    ],
     "intPrefs": [
         {
             "key": "FirstStartup_YG2",

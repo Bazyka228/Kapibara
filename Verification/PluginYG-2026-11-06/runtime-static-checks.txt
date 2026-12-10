@@ -1,0 +1,10 @@
+PASS save_version_1_retained
+PASS save_key_retained
+PASS backup_retained
+PASS language_additive_default
+PASS manual_language_priority
+PASS interstitial_guard
+PASS interval_60
+PASS warning_3_seconds
+PASS ad_reward_only_callback
+PASS save_before_ad_reward_notice
